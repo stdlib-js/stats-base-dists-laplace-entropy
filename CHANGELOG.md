@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-31)
+## Unreleased (2026-11-10)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`0ed7f0b`](https://github.com/stdlib-js/stdlib/commit/0ed7f0b340be8f892ea8b50cfc1fa4ede1349eab) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/entropy` [(#16560)](https://github.com/stdlib-js/stdlib/pull/16560) _(by Subham Mahapatra)_
 -   [`9c93332`](https://github.com/stdlib-js/stdlib/commit/9c93332b944c7c628248ec9d1ac2626798767c9a) - **test:** migrate `stats/base/dists/laplace/entropy` to ULP-based assertions [(#15012)](https://github.com/stdlib-js/stdlib/pull/15012) _(by Aryan kumar)_
 -   [`4a0c3be`](https://github.com/stdlib-js/stdlib/commit/4a0c3be4719f713b69a8ff6b66cc3b0573bf4444) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`f25221d`](https://github.com/stdlib-js/stdlib/commit/f25221d5fcb5e84cb0ad4951db6f08f254c12d15) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -29,11 +30,12 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
 -   Philipp Burckhardt
+-   Subham Mahapatra
 -   Vishal Gaikwad
 
 </section>
